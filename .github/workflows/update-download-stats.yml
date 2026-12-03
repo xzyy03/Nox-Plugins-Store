@@ -1,0 +1,29 @@
+name: Update download stats
+
+on:
+  schedule:
+    # 每 6 小时跑一次。traffic API 是 14 天滚动窗口，频率太高没意义，
+    # 太低则会因为窗口滑动丢失增量，6 小时是安全值。
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-download-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Update download counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_download_stats.py --repo "$GITHUB_REPOSITORY"
