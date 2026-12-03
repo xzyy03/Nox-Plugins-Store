@@ -158,6 +158,11 @@
         "published_at": {
           "type": "string",
           "description": "入库/上架时间（ISO8601 UTC）。由 ingest_inbox.py 与 upload_plugin.py 写入，不是插件清单字段。"
+        },
+        "downloads": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "累计下载安装量。由 scripts/update_download_stats.py 定时写入，客户端只读展示。"
         }
       }
     }
