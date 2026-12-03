@@ -15,7 +15,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/bigorange.github-mcp_1.5.2.zip",
       "repository": "https://github.com/bigorange/nox-github-mcp",
-      "version": "1.5.2"
+      "version": "1.5.2",
+      "downloads": 2
     },
     {
       "author": "caudi",
@@ -32,7 +33,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/caudi.core_1.0.0.zip",
       "repository": "https://github.com/caudi/core",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -48,7 +50,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.demo-kit_1.2.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.2.0"
+      "version": "1.2.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -65,7 +68,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.dev-tools_1.1.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -82,7 +86,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.inpage-translator_2.1.0.zip",
       "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.1.0"
+      "version": "2.1.0",
+      "downloads": 0
     },
     {
       "author": "community",
@@ -99,7 +104,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.modef_0.9.1.zip",
       "repository": "https://github.com/Magiczerowxy/dsh-modef",
-      "version": "0.9.1"
+      "version": "0.9.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -115,7 +121,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.background-approval_1.1.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -131,7 +138,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.capabilities_1.0.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -148,7 +156,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.chat-bridge_1.2.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.2.0"
+      "version": "1.2.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -164,7 +173,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.gallery_1.1.0.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -181,7 +191,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.memory_1.0.1.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -197,7 +208,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.provider_1.0.2.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.0.2"
+      "version": "1.0.2",
+      "downloads": 0
     },
     {
       "author": "demo",
@@ -214,7 +226,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.ssh-manager_1.1.4.zip",
       "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "version": "1.1.4"
+      "version": "1.1.4",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -231,7 +244,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.dafeiyu-pet_2.9.1.zip",
       "repository": "https://github.com/jinghan/dafeiyu-pet",
-      "version": "2.9.1"
+      "version": "2.9.1",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -248,7 +262,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.env-deps_1.1.0.zip",
       "repository": "https://github.com/jinghan/env-deps-nox",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 3
     },
     {
       "author": "jinghan",
@@ -265,7 +280,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.han_3.0.0.zip",
       "repository": "https://github.com/jinghan/han-nox",
-      "version": "3.0.0"
+      "version": "3.0.0",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -282,7 +298,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.0.zip",
       "repository": "https://github.com/jinghan/spoof-proxy",
-      "version": "1.1.0"
+      "version": "1.1.0",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -299,7 +316,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.subagents-pack_1.1.1.zip",
       "repository": "https://github.com/jinghan/subagents-pack-nox",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "jinghan",
@@ -316,7 +334,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.toolbox_1.1.8.zip",
       "repository": "https://github.com/ADWMC/helm-d",
-      "version": "1.1.8"
+      "version": "1.1.8",
+      "downloads": 0
     },
     {
       "author": "liulei92",
@@ -333,7 +352,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/liulei92.gpt-gateway_1.0.1.zip",
       "repository": "https://github.com/lza6/Chat-AI-APP-2api",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "moss",
@@ -350,7 +370,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/moss.armor-deepseek_1.1.1.zip",
       "repository": "https://github.com/moss/armor-deepseek",
-      "version": "1.1.1"
+      "version": "1.1.1",
+      "downloads": 0
     },
     {
       "author": "raccoon",
@@ -366,7 +387,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/raccoon.gateway_1.0.1.zip",
       "repository": "https://github.com/raccoon-gateway/raccoon-gateway-plugin",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "downloads": 0
     },
     {
       "author": "yyds0399",
@@ -383,7 +405,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.header-disguise_1.4.1.zip",
       "repository": "https://github.com/yintaozhou1/header-disguise",
-      "version": "1.4.1"
+      "version": "1.4.1",
+      "downloads": 4
     },
     {
       "author": "yyds0399",
@@ -400,7 +423,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.pojia-gateway_1.0.0.zip",
       "repository": "https://github.com/xzyy03/pojia2api-android",
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "downloads": 0
     },
     {
       "author": "一束挽风",
@@ -418,7 +442,8 @@
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.turn-guard_2.1.0.zip",
       "published_at": "2026-11-27T18:49:37Z",
       "repository": "https://github.com/demo/nox-turn-guard",
-      "version": "2.1.0"
+      "version": "2.1.0",
+      "downloads": 0
     },
     {
       "author": "yyds0399",
@@ -435,7 +460,8 @@
       },
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/一束挽风.wb-gateway_1.6.0.zip",
       "repository": "https://github.com/yintaozhou1/wb2api_android",
-      "version": "1.6.0"
+      "version": "1.6.0",
+      "downloads": 0
     },
     {
       "id": "jinghan.genesis",
@@ -453,7 +479,8 @@
       "version": "2.0.0",
       "published_at": "2026-11-28T09:25:45Z",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.genesis_2.0.0.zip",
-      "icon": "shield"
+      "icon": "shield",
+      "downloads": 0
     }
   ],
   "schema_version": 1
