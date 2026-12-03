@@ -25,5 +25,7 @@ jobs:
           python-version: "3.12"
       - name: Update download counts
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # 必须用个人 PAT：traffic API 需要仓库 admin 权限，Actions 自动注入的
+          # GITHUB_TOKEN 只有 contents 类权限，读 traffic 会 401。
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
         run: python scripts/update_download_stats.py --repo "$GITHUB_REPOSITORY"
