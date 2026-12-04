@@ -480,7 +480,8 @@
       "version": "1.4.0",
       "published_at": "2026-12-04T07:59:07Z",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/magpie.gateway_1.4.0.zip",
-      "icon": "server"
+      "icon": "server",
+      "downloads": 0
     },
     {
       "id": "jinghan.spoof-proxy",
@@ -498,7 +499,8 @@
       "version": "1.1.3",
       "published_at": "2026-12-04T13:45:06Z",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
-      "icon": "shield"
+      "icon": "shield",
+      "downloads": 0
     }
   ],
   "schema_version": 1
