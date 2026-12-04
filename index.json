@@ -481,6 +481,24 @@
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.genesis_2.0.0.zip",
       "icon": "shield",
       "downloads": 0
+    },
+    {
+      "id": "magpie.gateway",
+      "name": {
+        "default": "Magpie Gateway",
+        "zh-CN": "Magpie 网关"
+      },
+      "description": {
+        "default": "Installs magpie inside the app's Linux environment, keeps its local gateway (or gateway plus web console) running, and adds a native panel for status, start mode, ports, web key and the install proxy. Installs by downloading the release binary directly, verifies its sha256, degrades gracefully when the container has no CA store, and reports exactly why an install failed.",
+        "zh-CN": "在 App 的 Linux 环境里自动安装 magpie，托管它的本地网关（或网关 + 网页控制台），并提供原生面板查看状态、启动/停止、切换启动方式、改端口与网页 key、配置安装代理。安装走直连下载 + sha256 校验，容器缺 CA 包时自动降级，失败时给出具体原因与环境自检。"
+      },
+      "author": "magpie",
+      "repository": "https://github.com/htwdwu/magpie-gateway",
+      "license": "MIT",
+      "version": "1.4.0",
+      "published_at": "2026-12-04T07:59:07Z",
+      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/magpie.gateway_1.4.0.zip",
+      "icon": "server"
     }
   ],
   "schema_version": 1
