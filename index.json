@@ -286,24 +286,6 @@
     {
       "author": "jinghan",
       "description": {
-        "default": "Local reverse proxy that spoofs whitelisted coding clients, with multi-upstream routing by model.",
-        "zh-CN": "本地 HTTP 反代：把请求伪装成 Codex / Claude Code 等白名单客户端转发到中转站，绕开「仅支持编程客户端」的 403。支持多上游聚合，按请求 model 自动路由。"
-      },
-      "icon": "shield",
-      "id": "jinghan.spoof-proxy",
-      "license": "MIT",
-      "name": {
-        "default": "Client Spoof Proxy",
-        "zh-CN": "客户端伪装反代"
-      },
-      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.0.zip",
-      "repository": "https://github.com/jinghan/spoof-proxy",
-      "version": "1.1.0",
-      "downloads": 2
-    },
-    {
-      "author": "jinghan",
-      "description": {
         "default": "Installs a curated team of 8 sub-agents into ~/.nox/agents on enable. Add/remove each one or all from a simple panel. By 惊寒.",
         "zh-CN": "装插件即自动把 8 个子代理写进 ~/.nox/agents；面板里可单独或批量安装/卸载，卸载插件即删除子代理。作者：惊寒。"
       },
@@ -499,6 +481,24 @@
       "published_at": "2026-12-04T07:59:07Z",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/magpie.gateway_1.4.0.zip",
       "icon": "server"
+    },
+    {
+      "id": "jinghan.spoof-proxy",
+      "name": {
+        "zh-CN": "客户端伪装反代",
+        "default": "Client Spoof Proxy"
+      },
+      "description": {
+        "zh-CN": "本地 HTTP 反代：把请求伪装成 Codex / Claude Code 等白名单客户端转发到中转站，绕开「仅支持编程客户端」的 403。支持多上游聚合，按请求 model 自动路由。",
+        "default": "Local reverse proxy that spoofs whitelisted coding clients, with multi-upstream routing by model."
+      },
+      "author": "jinghan",
+      "repository": "https://github.com/jinghan/spoof-proxy",
+      "license": "MIT",
+      "version": "1.1.3",
+      "published_at": "2026-12-04T13:45:06Z",
+      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
+      "icon": "shield"
     }
   ],
   "schema_version": 1
