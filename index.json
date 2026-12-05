@@ -74,24 +74,6 @@
     {
       "author": "community",
       "description": {
-        "default": "Translate the built-in browser's current page into Chinese. The plugin hands the task to the current AI session, which drives the browser itself.",
-        "zh-CN": "把内置浏览器当前页面翻译成中文。插件把任务派给当前工作区的 AI 会话，由 AI 用自己的浏览器工具取节点、翻译、回填。"
-      },
-      "id": "community.inpage-translator",
-      "license": "MIT",
-      "logo": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/icons/community.inpage-translator.png",
-      "name": {
-        "default": "In-Page Translator",
-        "zh-CN": "整页翻译"
-      },
-      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.inpage-translator_2.1.0.zip",
-      "repository": "https://github.com/7gzgn/dsh-inpage-translator",
-      "version": "2.1.0",
-      "downloads": 0
-    },
-    {
-      "author": "community",
-      "description": {
         "default": "Port of dsh-modef to AiCode: a model picker with a Claude-style reasoning-effort slider, four max-tier animations, and a request hook that applies the chosen effort to OpenAI-compatible chat requests.",
         "zh-CN": "将 dsh-modef 适配到 AiCode：模型列表 + Claude 风格推理强度滑块 + 四种最高档动画，并通过请求 hook 把所选档位写入 OpenAI 兼容的聊天请求。发布前请把 repository 改成你自己的仓库地址。"
       },
@@ -501,6 +483,24 @@
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.spoof-proxy_1.1.3.zip",
       "icon": "shield",
       "downloads": 0
+    },
+    {
+      "id": "community.inpage-translator",
+      "name": {
+        "default": "In-Page Translator",
+        "zh-CN": "整页翻译"
+      },
+      "description": {
+        "default": "Translate the built-in browser's current page into the target language. The plugin calls the configured AI provider itself and fills translations back in place, with a bilingual (original + translation) mode.",
+        "zh-CN": "把内置浏览器当前页面翻译成目标语言。插件自己调用你配置的 AI 供应商，把译文按原文/译文对照或就地替换的方式回填到页面。"
+      },
+      "author": "community",
+      "repository": "https://github.com/7gzgn/dsh-inpage-translator",
+      "license": "MIT",
+      "version": "2.2.0",
+      "published_at": "2026-12-05T02:21:29Z",
+      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/community.inpage-translator_2.2.0.zip",
+      "logo": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/icons/community.inpage-translator.png"
     }
   ],
   "schema_version": 1
