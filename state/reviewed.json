@@ -1,0 +1,122 @@
+{
+  "community.demo-kit": {
+    "version": "1.2.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "community.dev-tools": {
+    "version": "1.1.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.background-approval": {
+    "version": "1.1.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.capabilities": {
+    "version": "1.0.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.chat-bridge": {
+    "version": "1.2.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.gallery": {
+    "version": "1.1.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.memory": {
+    "version": "1.0.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.provider": {
+    "version": "1.0.2",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.ssh-manager": {
+    "version": "1.1.4",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "raccoon.gateway": {
+    "version": "1.0.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "moss.armor-deepseek": {
+    "version": "1.1.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "一束挽风.wb-gateway": {
+    "version": "1.5.2",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "community.modef": {
+    "version": "0.9.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.dafeiyu-pet": {
+    "version": "2.9.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.han": {
+    "version": "3.0.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.spoof-proxy": {
+    "version": "1.0.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "community.inpage-translator": {
+    "version": "2.1.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.env-deps": {
+    "version": "1.1.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.subagents-pack": {
+    "version": "1.1.1",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "demo.hello-nox": {
+    "version": "1.0.0",
+    "reviewed_at": "2026-12-10T00:00:00Z",
+    "submitted_by": "yyds0211",
+    "note": "初始基线：仓库恢复后统一标记为已确认"
+  }
+}
