@@ -67,9 +67,8 @@
   },
   "一束挽风.wb-gateway": {
     "version": "1.5.2",
-    "reviewed_at": "2026-12-10T00:00:00Z",
-    "submitted_by": "",
-    "note": "初始基线：仓库恢复后统一标记为已确认"
+    "reviewed_at": "",
+    "submitted_by": ""
   },
   "community.modef": {
     "version": "0.9.1",
