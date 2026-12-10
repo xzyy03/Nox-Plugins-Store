@@ -317,24 +317,6 @@
       "version": "1.1.1",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.subagents-pack_1.1.1.zip",
       "icon": "users"
-    },
-    {
-      "id": "demo.hello-nox",
-      "name": {
-        "default": "Hello Nox",
-        "zh-CN": "你好 Nox"
-      },
-      "description": {
-        "default": "Minimal demo plugin that greets the user and echoes back the given text.",
-        "zh-CN": "最小演示插件：向用户打招呼，并把传入的文本原样返回。用于验证插件提交流程。"
-      },
-      "author": "demo",
-      "submitted_by": "yyds0211",
-      "repository": "https://github.com/xzyy03/Nox-Plugins-Store",
-      "license": "MIT",
-      "version": "1.0.0",
-      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/demo.hello-nox_1.0.0.zip",
-      "icon": "smile"
     }
   ]
 }
