@@ -1,0 +1,19 @@
+# 关键路径的改动必须由维护者批准才能合并。
+#
+# 2026-12-10 的攻击就是这样发生的：攻击者拿到一个带 workflow 权限的 token，
+# 往仓库推了 .github/workflows/purge.yml，工作流运行时读到仓库 secrets，
+# 用它删光了账号下的全部仓库。工作流文件是「能在 CI 里执行任意代码」的入口，
+# 一旦被合并就等于把仓库 secrets 交出去。
+#
+# 加上 CODEOWNERS 后，即使有写权限的凭据泄露，改这些路径也必须过维护者审批。
+
+# 工作流定义：可以执行任意命令、能读 secrets
+/.github/                @xzyy03
+
+# 入库与审核脚本：能改写索引，等价于能上架任意插件
+/scripts/               @xzyy03
+
+# 索引与状态：直接决定用户能看到什么
+/index.json             @xzyy03
+/state/                 @xzyy03
+/schema/                @xzyy03
