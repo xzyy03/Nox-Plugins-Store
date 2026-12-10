@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
-"""把上传暂存区的插件并入商店索引。
+"""把 incoming/ 下的插件并入商店索引。
 
-暂存区是独立仓库（默认 yyds0399/Muse-Plugins-Inbox），App 只对它有写权限。
-本脚本定时扫描它的 incoming/ 目录，逐个审计并合并：
+开发者由开发端 App 以自己的 GitHub 身份 fork 本仓库，把包提交到 fork 的
+incoming/，再向本仓库开 PR；维护者合并后本脚本入库。
+
+扫描目标是本仓库的 incoming/（环境变量可覆盖）。早先版本扫描一个独立
+的「暂存区」仓库，但那个仓库要额外保存一份高权限凭据，2026-12-10 的
+删库事件就是从这个缺口打进来的，因此合并为单仓库。
+
+逐个审计并合并：
 
 - 审计通过：包复制到本仓库 packages/，索引新增或覆盖该 id
 - 审计不通过：写入 state/rejected.json 记录原因，不动索引
 - 索引里已有同 id 同版本：跳过，保证幂等
 
-这样凭据边界很清楚：App 只能往暂存区写，能否上架完全由本仓库的审计决定。
+能否上架完全由维护者合并 PR 这一动作决定，客户端不持有任何写权限凭据。
 """
 
 import base64
@@ -28,7 +34,7 @@ import audit_plugin  # noqa: E402
 API = "https://api.github.com"
 USER_AGENT = "nox-plugin-ingest"
 
-DEFAULT_INBOX = "yyds0399/Muse-Plugins-Inbox"
+DEFAULT_INBOX = "xzyy03/Nox-Plugins-Store"
 DEFAULT_INDEX_REPO = "xzyy03/Nox-Plugins-Store"
 PACKAGES_DIR = "packages"
 ICONS_DIR = "icons"
