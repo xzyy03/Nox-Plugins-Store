@@ -1,0 +1,47 @@
+name: Review plugin action
+
+# 审核端 App 只 dispatch 这个工作流，真正的索引改写在仓库侧完成：
+# 在手机上重新实现一遍合并/清包/写图标的逻辑既重复又容易写坏，
+# 而且多人同时操作时本地改文件会互相覆盖。
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "approve=标记已确认；reject=下架并删除包"
+        required: true
+        type: choice
+        options:
+          - approve
+          - reject
+      plugin_ids:
+        description: "插件 id，多个用英文逗号分隔"
+        required: true
+        type: string
+      reason:
+        description: "下架原因（reject 时填写，会写进 state/rejected.json）"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: review-action
+  cancel-in-progress: false
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run review script
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          ACTION: ${{ inputs.action }}
+          PLUGIN_IDS: ${{ inputs.plugin_ids }}
+          REASON: ${{ inputs.reason }}
+          NOW: ${{ github.run_started_at }}
+        run: python3 scripts/review_plugins.py
