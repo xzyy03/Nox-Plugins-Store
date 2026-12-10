@@ -105,6 +105,27 @@ def ascii_author(publisher, plugin_id, fallback: str) -> str:
     return "plugin"
 
 
+def last_committer(token: str, repo: str, path: str) -> str:
+    """取某个文件最后一次提交的作者登录名。
+
+    PR 合并走 squash，落地的提交作者就是 PR 作者——也就是提交插件的人。
+    GitHub API 的 commits 接口按新到旧返回，取第一条即可。仓库内文件
+    也可能由维护者手动上传，此时拿到的是维护者自己，符合事实。
+    """
+    quoted = urllib.parse.quote(path)
+    status, data = gh(
+        token, "GET", f"{API}/repos/{repo}/commits?path={quoted}&per_page=1"
+    )
+    if status != 200 or not isinstance(data, list) or not data:
+        return ""
+    commit = data[0]
+    author = (commit.get("author") or {}).get("login") or ""
+    if author:
+        return author
+    # 作者账号已注销时 author 为 null，退回 git 提交信息里的名字
+    return ((commit.get("commit") or {}).get("author") or {}).get("name") or ""
+
+
 def read_manifest(data: bytes) -> dict | None:
     try:
         archive = zipfile.ZipFile(io.BytesIO(data))
@@ -223,6 +244,9 @@ def main() -> int:
             rejected[item["name"]] = f"超过 {MAX_PACKAGE_BYTES // 1024 // 1024}MB"
             continue
 
+        # 记录是谁把这个包提交上来的（PR 合并后落地提交的作者）。
+        committer = last_committer(token, inbox, f"incoming/{item['name']}")
+
         manifest = read_manifest(data)
         if manifest is None:
             rejected[item["name"]] = "包内没有合法的 plugin.json"
@@ -264,6 +288,9 @@ def main() -> int:
                 "author": ascii_author(
                     manifest.get("publisher"), manifest.get("id"), inbox.split("/")[0]
                 ),
+                # 真正把包提交上来的人（GitHub 登录名）。author 是插件清单里
+                # 自报的发布者，两者可能不同——记录提交者便于追溯来源。
+                "submitted_by": committer,
                 "repository": manifest.get("repository") or f"https://github.com/{inbox}",
                 "license": manifest.get("license") or "MIT",
                 "version": version,

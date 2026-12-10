@@ -154,6 +154,12 @@
           "type": "string",
           "pattern": "^[a-z][a-z0-9-]{0,31}$",
           "maxLength": 32
+        },
+        "submitted_by": {
+          "type": "string",
+          "description": "提交该插件包的 GitHub 登录名（PR 合并后落地提交的作者），用于追溯来源",
+          "pattern": "^[A-Za-z0-9]([A-Za-z0-9-]{0,38})$",
+          "maxLength": 39
         }
       }
     }
