@@ -52,6 +52,13 @@ TEXT_EXTENSIONS = {
     ".txt", ".yaml", ".yml", ".vue", ".xml", ".svg",
 }
 
+# 文档类文件只做体积与路径检查，不参与危险模式匹配。
+#
+# 提示词/技能库这类插件的正文就是 .md 资料，里面的 /bin/sh、su、eval( 是技术
+# 讨论而不是要执行的东西——按关键字扫会把正常的漏洞分析文档判成恶意代码。
+# 真正的可执行面在 .js/.py/.sh 里，那里照旧全量扫描。
+PROSE_EXTENSIONS = {".md", ".txt", ".rst", ".adoc"}
+
 
 def api_get(url: str, token: str | None = None) -> bytes:
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
@@ -149,6 +156,8 @@ def audit_archive(data: bytes) -> list[str]:
             problems.append(f"文本文件过大：{name}")
             continue
         if Path(name).name in VENDORED_FILES:
+            continue
+        if suffix in PROSE_EXTENSIONS:
             continue
         try:
             text = archive.read(info).decode("utf-8", errors="replace")
