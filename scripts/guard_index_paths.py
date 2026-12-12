@@ -2,7 +2,7 @@
 """PR 守卫：拒绝那些直接改索引产物的拉取请求。
 
 index.json 与 packages/ 是 ingest 工作流的产物，只能由 CI 在合并 incoming/
-里的包之后写入。2026-12-12 的 PR #2 直接把这把整个 index.json（322 行）替换成
+里的包之后写入。state/ 与 schema/ 不在此列——那两个需要人工维护。2026-12-12 的 PR #2 直接把这把整个 index.json（322 行）替换成
 一行 base64 文本，校验虽然报错，但因为当时没设必需检查，合并还是成功了，
 main 上的索引因此坏掉，客户端拉不到任何插件。
 
@@ -16,7 +16,7 @@ import json
 import os
 import sys
 
-PROTECTED_PREFIXES = ("index.json", "packages/", "state/", "schema/")
+PROTECTED_PREFIXES = ("index.json", "packages/")
 
 
 def main() -> int:
