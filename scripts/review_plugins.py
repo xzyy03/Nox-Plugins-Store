@@ -61,20 +61,37 @@ def read_json_file(token, repo, path):
     return json.loads(raw), data["sha"]
 
 
-def write_json_file(token, repo, path, obj, sha, message):
-    payload = {
-        "message": message,
-        "content": base64.b64encode(
-            (json.dumps(obj, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
-        ).decode("ascii"),
-    }
-    if sha:
-        payload["sha"] = sha
-    status, data = gh(token, "PUT", f"{API}/repos/{repo}/contents/{path}", payload)
-    if status not in (200, 201):
-        print(f"  ! 写 {path} 失败: {status} {data}")
-        return False
-    return True
+def write_json_file(token, repo, path, obj, sha, message, attempts: int = 3):
+    """写仓库文件，遇到 sha 冲突时重取最新 sha 再试。
+
+    ingest-inbox 每 15 分钟跑一次，两边可能同时改 state/ 下的文件；第一次写
+    拿的是旧 sha 会 409，重取一次就能成功。真正写不进去时返回 False，由调用方
+    决定是否让整个任务失败——静默放过会让审核端显示"已通过"但仓库没变化。
+    """
+    last = ""
+    for attempt in range(attempts):
+        payload = {
+            "message": message,
+            "content": base64.b64encode(
+                (json.dumps(obj, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+            ).decode("ascii"),
+        }
+        if sha:
+            payload["sha"] = sha
+        status, data = gh(token, "PUT", f"{API}/repos/{repo}/contents/{path}", payload)
+        if status in (200, 201):
+            return True
+        last = f"{status} {data}"
+        if status in (409, 422) and attempt + 1 < attempts:
+            # sha 过期：重读一次拿最新值，对象内容本身不需要变
+            fresh, fresh_sha = read_json_file(token, repo, path)
+            if fresh_sha:
+                sha = fresh_sha
+                print(f"  · {path} sha 已更新，重试写入")
+                continue
+        break
+    print(f"  ! 写 {path} 失败: {last}")
+    return False
 
 
 def delete_file(token, repo, path, message):
@@ -130,10 +147,14 @@ def main() -> int:
             changed += 1
             print(f"  ✓ {pid} v{entry.get('version')} 标记为已确认")
         if changed:
-            write_json_file(
+            if not write_json_file(
                 token, repo, "state/reviewed.json", reviewed, reviewed_sha,
                 f"chore: 确认 {changed} 个插件",
-            )
+            ):
+                # 写不进去就必须失败：审核端看到绿灯会以为这一版确认过了，
+                # 但待审列表里还会一直挂着，下次点通过也不会变。
+                print("::error::已确认表写入失败，本次审核未生效")
+                return 1
         return 0
 
     # reject
@@ -167,9 +188,14 @@ def main() -> int:
         print(f"  ✓ {pid} v{version} 已下架并删除 {pkg}")
 
     index["plugins"] = remaining
-    write_json_file(token, repo, "index.json", index, index_sha, f"chore: 下架 {len(removed)} 个插件")
-    write_json_file(token, repo, "state/reviewed.json", reviewed, reviewed_sha, "chore: 同步已确认表")
-    write_json_file(token, repo, "state/rejected.json", rejected, rejected_sha, "chore: 记录下架原因")
+    ok = write_json_file(token, repo, "index.json", index, index_sha, f"chore: 下架 {len(removed)} 个插件")
+    if not write_json_file(token, repo, "state/reviewed.json", reviewed, reviewed_sha, "chore: 同步已确认表"):
+        ok = False
+    if not write_json_file(token, repo, "state/rejected.json", rejected, rejected_sha, "chore: 记录下架原因"):
+        ok = False
+    if not ok:
+        print("::error::下架未完全写入，请重试")
+        return 1
     return 0
 
 
