@@ -35,6 +35,12 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: python -m pip install --quiet jsonschema==4.23.0
+      - name: Guard index artifacts
+        # index.json 与 packages/ 是 ingest 工作流的产物，PR 不该直接改：
+        # 客户端曾把索引写成 base64 文本提交上来，校验虽红但合并仍成功。
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/guard_index_paths.py
       - name: Validate index
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
