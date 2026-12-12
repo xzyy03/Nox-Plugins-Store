@@ -111,5 +111,10 @@
     "reviewed_at": "2026-12-10T00:00:00Z",
     "submitted_by": "",
     "note": "初始基线：仓库恢复后统一标记为已确认"
+  },
+  "jinghan.cloud-library": {
+    "version": "1.2.1",
+    "reviewed_at": "2026-12-12T15:00:00Z",
+    "submitted_by": ""
   }
 }
