@@ -334,6 +334,23 @@
       "version": "1.2.1",
       "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/jinghan.cloud-library_1.2.1.zip",
       "icon": "book"
+    },
+    {
+      "id": "lcs.aicode-compat",
+      "name": {
+        "default": "AiCode Path Bridge",
+        "zh-CN": "AiCode 路径兼容层"
+      },
+      "description": {
+        "default": "Map legacy ~/.aicode directories and files to Nox's ~/.nox so unmodified AiCode plugins work directly in Nox, with automatic self-healing on startup and directory changes.",
+        "zh-CN": "把 ~/.aicode 下的技能、提示词与 MCP 配置映射到 Nox 的 ~/.nox，让未适配 Nox 的 AiCode 插件无需修改即可生效，并随启动与目录变化自动修复软链。"
+      },
+      "author": "lcs",
+      "repository": "https://github.com/Hakusho1dhsj/wuziqi",
+      "license": "MIT",
+      "version": "1.0.0",
+      "package_url": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/packages/lcs.aicode-compat_1.0.0.zip",
+      "logo": "https://raw.githubusercontent.com/xzyy03/Nox-Plugins-Store/main/icons/lcs.aicode-compat.png"
     }
   ]
 }
